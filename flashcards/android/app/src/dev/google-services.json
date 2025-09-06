@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "551881652171",
+    "project_id": "flashcards-pre-prod",
+    "storage_bucket": "flashcards-pre-prod.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:551881652171:android:f96e03168ee447cf27284e",
+        "android_client_info": {
+          "package_name": "com.example.flashcards.dev"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAt9YQPDYYGTM6FrTXU7GaJiUsEd-5wxP8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
