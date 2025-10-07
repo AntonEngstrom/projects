@@ -28,7 +28,8 @@ class _FlashcardState extends State<Flashcard> {
     if (widget.front != oldWidget.front) {
       setState(() {
         _cardText = widget.front;
-
+        isShowingAnswer = true;
+        //print("flashcard is loaded");
       });
     }
   }

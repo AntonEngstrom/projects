@@ -1,9 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:firebase_core/firebase_core.dart';
+import 'package:provider/provider.dart';
 import 'firebase_options.dart';
 import 'package:firebase_auth/firebase_auth.dart' hide EmailAuthProvider;
 import 'package:firebase_ui_auth/firebase_ui_auth.dart' ;
 import 'home.dart';
+import 'card_stack.dart';
 
 void main() async {
   print("main funktionen kallas!");
@@ -14,7 +16,12 @@ void main() async {
 
   print("firebase initializeras!");
 
-  runApp(const MyApp());
+  runApp(
+    ChangeNotifierProvider(
+      create: (context) => CardStack(),
+      child: const MyApp()
+    )
+  );
 }
 
 class MyApp extends StatelessWidget {
